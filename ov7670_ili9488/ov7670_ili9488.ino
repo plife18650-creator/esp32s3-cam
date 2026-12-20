@@ -101,7 +101,7 @@ static bool cameraInit() {
   config.pin_pwdn     = PWDN_GPIO_NUM;
   config.pin_reset    = RESET_GPIO_NUM;
 
-  config.xclk_freq_hz = 16000000;
+  config.xclk_freq_hz = 12000000;
   config.pixel_format = PIXFORMAT_RGB565;
   config.frame_size   = FRAMESIZE_QQVGA;
   config.fb_count     = 2;
