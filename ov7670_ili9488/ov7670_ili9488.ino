@@ -58,7 +58,7 @@ static void lcdInit() {
   delay(150);
 
   lcdSpi.begin(PIN_SCK, PIN_MISO, PIN_MOSI, PIN_CS);
-  lcdSpi.beginTransaction(SPISettings(27000000, MSBFIRST, SPI_MODE0));
+  lcdSpi.beginTransaction(SPISettings(20000000, MSBFIRST, SPI_MODE0));
 
   lcdCmd(0x01); delay(150);
   lcdCmd(0x11); delay(150);
@@ -101,9 +101,9 @@ static bool cameraInit() {
   config.pin_pwdn     = PWDN_GPIO_NUM;
   config.pin_reset    = RESET_GPIO_NUM;
 
-  config.xclk_freq_hz = 10000000;
+  config.xclk_freq_hz = 16000000;
   config.pixel_format = PIXFORMAT_RGB565;
-  config.frame_size   = FRAMESIZE_QVGA;
+  config.frame_size   = FRAMESIZE_QQVGA;
   config.fb_count     = 2;
   config.fb_location  = CAMERA_FB_IN_PSRAM;
   config.grab_mode    = CAMERA_GRAB_LATEST;
